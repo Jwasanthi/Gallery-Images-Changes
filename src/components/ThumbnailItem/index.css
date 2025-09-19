@@ -1,0 +1,20 @@
+/* Write your code here. */
+.thumbnail-list {
+  margin-bottom: 10px;
+  margin-right: 10px;
+}
+.thumbnail-button {
+  outline: none;
+  background: transparent;
+  border: 0px solid;
+  padding: 0px;
+  cursor: pointer;
+}
+.thumbnail {
+  width: 60px;
+  height: 60px;
+  opacity: 0.5;
+}
+.active {
+  opacity: 1;
+}
